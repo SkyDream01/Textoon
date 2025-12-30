@@ -1,5 +1,5 @@
 {
-    "comfyui_ip_port": "x.x.x.x:xx",
+    "comfyui_ip_port": "127.0.0.1:5525",
 
     "text_model_dir": "checkpoints/qwen2_5-1_5b-20250224-merged",
     

@@ -27,7 +27,7 @@
     "inputs": {
       "text": [
         "21",
-        0
+        2
       ],
       "speak_and_recognation": true,
       "clip": [
@@ -195,27 +195,32 @@
   },
   "20": {
     "inputs": {
-      "model": "unsloth/Meta-Llama-3.1-8B-bnb-4bit"
+      "model": "microsoft/Florence-2-large",
+      "precision": "fp16",
+      "attention": "sdpa"
     },
-    "class_type": "Joy_caption_load"
+    "class_type": "DownloadAndLoadFlorence2Model"
   },
   "21": {
     "inputs": {
-      "prompt": "A descriptive caption for this image",
-      "max_new_tokens": 512,
-      "temperature": 0.5,
-      "cache": false,
-      "speak_and_recognation": true,
-      "joy_pipeline": [
-        "20",
-        0
-      ],
       "image": [
         "22",
         0
+      ],
+      "text_input": "A descriptive caption for this image",
+      "task": "more_detailed_caption",
+      "fill_mask": false,
+      "keep_model_loaded": true,
+      "max_new_tokens": 1024,
+      "num_beams": 3,
+      "do_sample": false,
+      "output_format": "string",
+      "florence2_model": [
+        "20",
+        0
       ]
     },
-    "class_type": "Joy_caption"
+    "class_type": "Florence2Run"
   },
   "22": {
     "inputs": {
