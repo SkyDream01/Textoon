@@ -207,7 +207,7 @@
         "22",
         0
       ],
-      "text_input": "A descriptive caption for this image",
+      "text_input": "",
       "task": "more_detailed_caption",
       "fill_mask": false,
       "keep_model_loaded": true,
